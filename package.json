@@ -1,0 +1,49 @@
+{
+  "name": "@bodamark/ai-credit-ledger",
+  "version": "1.0.0",
+  "description": "Race-condition-free atomic credit ledger (reserve / commit / refund) for AI SaaS & Agent apps in TypeScript and PostgreSQL.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "schema.sql",
+    "README.md",
+    "LICENSE",
+    "brand"
+  ],
+  "keywords": [
+    "ai",
+    "saas",
+    "credits",
+    "metering",
+    "ledger",
+    "llm",
+    "openai",
+    "anthropic",
+    "postgresql",
+    "drizzle",
+    "race-condition"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
